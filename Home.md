@@ -9,19 +9,21 @@ sudo apt-get install automake python-dev libtool help2man gengetopt
 And here is the bash script I am using to try to compile (still not working yet)
 
 
-#!/bin/bash
-# Script used to fetch and compile openpace
-export MAKE_STANDALONE_TOOLCHAIN="/opt/Sdk/ndk-bundle/build/tools/make-standalone-toolchain.sh"
-export ANDROID_ARCH="arm"
+`export MAKE_STANDALONE_TOOLCHAIN="/opt/Sdk/ndk-bundle/build/tools/make-standalone-toolchain.sh"`
 
-git clone https://github.com/frankmorgner/openpace.git
-cd openpace
+`export ANDROID_ARCH="arm"`
 
-test -x configure || autoreconf --verbose --install
-./configure --enable-java --enable-python --enable-openssl-install
-make android
-exit
+`git clone https://github.com/frankmorgner/openpace.git`
+
+`cd openpace`
+
+`test -x configure || autoreconf --verbose --install`
+
+`./configure --enable-java --enable-python --enable-openssl-install`
+
+`make android`
+
+`exit`
       
-
 
 
